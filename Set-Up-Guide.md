@@ -6,3 +6,8 @@
 3. Navigate to the repo folder and run `npm install`
 4. To start the server run `npm run dev`
 5. Enjoy programming
+
+
+### If using Vs Code! and loads of error highlights!
+Follow the steps on this page, apart from the first one which is to create a project
+[https://simohamed.tech/blog/vue3-lint/](https://simohamed.tech/blog/vue3-lint/)
