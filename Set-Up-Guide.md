@@ -8,6 +8,6 @@
 5. Enjoy programming
 
 
-### If using Vs Code! and loads of error highlights!
+### If using VS Code and there are loads of error highlights:
 Follow the steps on this page, apart from the first one which is to create a project
 [https://simohamed.tech/blog/vue3-lint/](https://simohamed.tech/blog/vue3-lint/)
